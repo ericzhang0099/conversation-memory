@@ -1,0 +1,66 @@
+{
+  "date": "2026-03-15",
+  "total_words": 2,
+  "high_frequency_words": [],
+  "all_words": {
+    "的是什么": {
+      "count": 2,
+      "first_seen": "10:07",
+      "last_seen": "10:07",
+      "contexts": [
+        " memory然后第二天，你主动去检索被提及的这些词，具体是指的是什么。 然后，第二天被提及的同样多的词，就是第二天提及"
+      ],
+      "locations": [
+        {
+          "file": "feishu_chat",
+          "line": 5,
+          "column": 33,
+          "char_position": 127,
+          "timestamp": "10:07"
+        },
+        {
+          "file": "feishu_chat",
+          "line": 5,
+          "column": 33,
+          "char_position": 127,
+          "timestamp": "10:07"
+        }
+      ],
+      "type": "defined",
+      "clarified": false,
+      "clarification": null
+    },
+    "关键词胶囊": {
+      "count": 2,
+      "first_seen": "10:07",
+      "last_seen": "10:07",
+      "contexts": [
+        "件胶囊，而不要时间胶囊。然后我们之前刚刚写的另外一个， 可以叫做关键词胶囊。这样加以区分  对，统一一下，然后要产生自己"
+      ],
+      "locations": [
+        {
+          "file": "feishu_chat",
+          "line": 36,
+          "column": 2,
+          "char_position": 986,
+          "timestamp": "10:07"
+        },
+        {
+          "file": "feishu_chat",
+          "line": 36,
+          "column": 2,
+          "char_position": 986,
+          "timestamp": "10:07"
+        }
+      ],
+      "type": "defined",
+      "clarified": false,
+      "clarification": null
+    }
+  },
+  "new_words_today": [
+    "的是什么",
+    "关键词胶囊"
+  ],
+  "carried_from_yesterday": []
+}

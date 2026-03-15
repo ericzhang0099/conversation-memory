@@ -1,0 +1,35 @@
+{
+  "capsule_id": "CAP_20260315100718_965460",
+  "created_date": "2026-03-15",
+  "title": "创建对话记忆系统 (Conversation Memory)",
+  "purpose": "解决跨天记忆丢失问题，建立主动回忆机制；同时建立任务复盘系统，沉淀经验知识",
+  "method": "设计关键词胶囊系统（自动提取+频次排序+位置追踪+次日追问）+ 事件胶囊系统（目的/方法/结果/影响 + 1/2/3/7天回顾）",
+  "process": "1. 理解需求：关键词追踪（频次+位置+次日追问）+ 任务复盘（目的→方法→结果→影响）\n2. 设计两种胶囊：\n   - 关键词胶囊：自动提取对话高频词，按频次排序，记录精确位置\n   - 事件胶囊：每个任务独立存储，包含完整决策链条\n3. 实现核心脚本：\n   - keyword_tracker.py：关键词提取、频次统计、位置追踪\n   - task_retrospective.py：事件胶囊创建、回顾提醒、经验搜索\n4. 统一入口：conversation_memory.py 整合两种胶囊\n5. 设置独立记忆库：memory/ 目录下 keywords/ + capsules/ + retrospectives/\n6. 创建启动脚本：daily_start.sh 每天早上自动回顾",
+  "result": "success",
+  "result_detail": "完成对话记忆系统全套功能，包含：关键词胶囊（自动提取+次日追问）、事件胶囊（1/2/3/7天回顾）、统一日报、独立记忆库",
+  "impact": "1. 记忆连续性：次日早上通过高频词快速回忆昨天做了什么\n2. 经验沉淀：每个任务都有完整记录，可按1/2/3/7天复盘\n3. 知识可检索：支持关键词搜索历史任务和方法\n4. 独立可移植：记忆库完全独立，可备份迁移\n5. 后续所有对话都将通过此系统整理",
+  "keywords": [
+    "对话记忆",
+    "关键词胶囊",
+    "事件胶囊",
+    "任务复盘",
+    "记忆锚点",
+    "独立记忆库"
+  ],
+  "related_files": [
+    "skills/conversation-memory/SKILL.md",
+    "skills/conversation-memory/scripts/keyword_tracker.py",
+    "skills/conversation-memory/scripts/task_retrospective.py",
+    "skills/conversation-memory/scripts/conversation_memory.py",
+    "skills/conversation-memory/scripts/daily_start.sh"
+  ],
+  "timestamp": "2026-03-15T10:07:18.736362",
+  "review_schedule": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "reviews_completed": [],
+  "status": "active"
+}
